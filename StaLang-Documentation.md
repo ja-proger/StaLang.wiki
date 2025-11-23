@@ -1,0 +1,6 @@
+# Contents
+
+- [1. Data types]()
+Learn types of data, and core structures such as arrays, matrices, tuples
+- [2. ]
+- []
